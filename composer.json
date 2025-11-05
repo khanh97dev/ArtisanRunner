@@ -1,0 +1,17 @@
+{
+    "name": "root/artisan-runner",
+    "autoload": {
+        "psr-4": {
+            "ArtisanRunner\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Kai",
+            "email": "kai.t@apactech.io"
+        }
+    ],
+    "require": {
+        "symfony/process": "^7.3"
+    }
+}
