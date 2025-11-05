@@ -22,5 +22,5 @@ composer.json
 ```
 cmd
 ```
-compose require kai/ArtisanRunner@dev
+compose require kai/artisanrunner:dev-main
 ```
