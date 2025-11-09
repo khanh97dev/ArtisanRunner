@@ -1,5 +1,5 @@
 {
-    "name": "kai/artisanrunner",
+    "name": "kai/ArtisanRunner",
     "autoload": {
         "psr-4": {
             "ArtisanRunner\\": "src/"
